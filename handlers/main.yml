@@ -1,0 +1,8 @@
+---
+# handlers file for clickhouse
+
+- name: Restart clickhouse
+  become: true
+  ansible.builtin.service:
+    name: clickhouse-server
+    state: restarted

@@ -1,0 +1,4 @@
+---
+# defaults file for clickhouse
+
+clickhouse_version: "21.1.9.41-2"
